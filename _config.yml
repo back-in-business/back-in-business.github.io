@@ -1,0 +1,8 @@
+title: "Back in Business Knowledge Base"
+description: "Helping local businesses bounce back and grow stronger"
+url: "https://back-in-business.github.io"
+theme: minima
+header_pages:
+  - index.md
+plugins:
+  - jekyll-seo-tag
